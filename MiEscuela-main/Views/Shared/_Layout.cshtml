@@ -1,0 +1,145 @@
+﻿@using Microsoft.AspNetCore.Identity
+@inject SignInManager<SchoolSite.Data.ApplicationUser> SignInManager
+@inject UserManager<SchoolSite.Data.ApplicationUser> UserManager
+
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>@ViewData["Title"] - MiEscuela</title>
+
+  <!-- Bootstrap + Icons -->
+  <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+  <link rel="stylesheet" href="~/MiEscuela.styles.css" asp-append-version="true" />
+</head>
+<body class="app-body">
+  <!-- Sutil background con gradientes -->
+  <div class="bg-ornament"></div>
+
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-glass sticky-top">
+      <div class="container">
+        <!-- Brand -->
+        <a class="navbar-brand d-flex align-items-center gap-2" asp-controller="Home" asp-action="Index">
+          <span class="brand-mark">ES</span>
+          <span class="fw-bold brand-text">Escuela <span class="text-accent">Luisa</span></span>
+        </a>
+
+        <!-- Toggler -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar"
+                aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Links -->
+        <div class="collapse navbar-collapse" id="mainNavbar">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0 nav-pill">
+            <li class="nav-item"><a class="nav-link" asp-controller="Home" asp-action="Index"><i class="bi bi-house-door"></i> Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" asp-controller="Home" asp-action="About"><i class="bi bi-mortarboard"></i> Nosotros</a></li>
+            <li class="nav-item"><a class="nav-link" asp-controller="Eventos" asp-action="Index"><i class="bi bi-calendar-event"></i> Eventos</a></li>
+            <li class="nav-item"><a class="nav-link" asp-controller="Secciones" asp-action="Index"><i class="bi bi-grid-3x3-gap"></i> Secciones</a></li>
+
+            @* Enlaces solo para Admin *@
+            @if (User.IsInRole("Admin"))
+            {
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown"><i class="bi bi-shield-lock"></i> Administración</a>
+                <ul class="dropdown-menu shadow-sm">
+                  <li><a class="dropdown-item" asp-controller="Admin" asp-action="Index"><i class="bi bi-speedometer2 me-2"></i>Panel</a></li>
+                  <li><a class="dropdown-item" asp-controller="Users" asp-action="Index"><i class="bi bi-people me-2"></i>Usuarios</a></li>
+                  <li><a class="dropdown-item" asp-controller="Roles" asp-action="Index"><i class="bi bi-diagram-3 me-2"></i>Roles</a></li>
+                </ul>
+              </li>
+            }
+          </ul>
+
+          <div class="d-flex align-items-center gap-2">
+            <!-- Toggle Dark Mode -->
+            <button class="btn btn-icon" id="themeToggle" title="Cambiar tema" aria-label="Cambiar tema">
+              <i class="bi bi-moon-stars theme-icon"></i>
+            </button>
+
+            @if (SignInManager.IsSignedIn(User))
+            {
+              <div class="dropdown">
+                <button class="btn btn-outline-primary rounded-4 dropdown-toggle" data-bs-toggle="dropdown">
+                  <i class="bi bi-person-circle me-1"></i>
+                  @User.Identity?.Name
+                </button>
+                <ul class="dropdown-menu dropdown-menu-end shadow-sm">
+                  <li><a class="dropdown-item" asp-controller="Admin" asp-action="Index"><i class="bi bi-speedometer2 me-2"></i>Panel</a></li>
+                  <li><hr class="dropdown-divider"/></li>
+                  <li>
+                    <form method="post" asp-controller="Auth" asp-action="Logout" class="px-3 py-1">
+                      <button class="btn btn-danger-soft w-100"><i class="bi bi-box-arrow-right me-2"></i>Salir</button>
+                    </form>
+                  </li>
+                </ul>
+              </div>
+            }
+            else
+            {
+              <a class="btn btn-primary rounded-4" asp-controller="Auth" asp-action="Login">
+                <i class="bi bi-box-arrow-in-right me-1"></i> Ingresar
+              </a>
+            }
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container py-4 page-container">
+    @RenderBody()
+  </main>
+
+  <footer class="school-footer mt-auto">
+    <div class="container py-4 d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
+      <div class="d-flex align-items-center gap-2">
+        <span class="brand-mark-sm">ES</span>
+        <div class="small">
+          <div class="fw-semibold">Escuela la Luisa</div>
+          <div class="text-muted">Aprender • Crecer • Servir</div>
+        </div>
+      </div>
+      <div class="small text-muted">
+        © @DateTime.Now.Year — MiEscuela •
+        <a class="link-muted" asp-controller="Home" asp-action="Privacy">Privacidad</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // === Dark mode toggle con persistencia ===
+    (function() {
+      const root = document.documentElement;
+      const THEME_KEY = "mescuela-theme";
+      const saved = localStorage.getItem(THEME_KEY);
+      if (saved) root.setAttribute('data-theme', saved);
+
+      const btn = document.getElementById('themeToggle');
+      const updateIcon = () => {
+        const isDark = root.getAttribute('data-theme') === 'dark';
+        btn.querySelector('.theme-icon').className = isDark ? 'bi bi-sun theme-icon' : 'bi bi-moon-stars theme-icon';
+      };
+      updateIcon();
+
+      btn?.addEventListener('click', () => {
+        const current = root.getAttribute('data-theme') || 'light';
+        const next = current === 'light' ? 'dark' : 'light';
+        root.setAttribute('data-theme', next);
+        localStorage.setItem(THEME_KEY, next);
+        updateIcon();
+      });
+    })();
+  </script>
+
+  @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

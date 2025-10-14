@@ -1,0 +1,186 @@
+﻿@{
+    ViewData["Title"] = "Escuela la Luisa";
+}
+
+<!-- HERO -->
+<section class="hero-school text-white d-flex align-items-center">
+  <div class="container py-5">
+    <div class="row align-items-center g-4">
+      <div class="col-lg-7">
+        <h1 class="display-5 fw-bold mb-3">Bienvenidos a la <span class="brand-accent">Escuela la Luisa</span></h1>
+        <p class="lead mb-4">
+          Formamos personas con valores, pensamiento crítico y amor por el conocimiento.
+          Conoce nuestra misión, visión y las actividades que nos unen como comunidad educativa.
+        </p>
+        <div class="d-flex gap-2 flex-wrap">
+          <a class="btn btn-light btn-lg px-4" asp-controller="Home" asp-action="About">Conócenos</a>
+          <a class="btn btn-outline-light btn-lg px-4" asp-controller="Eventos" asp-action="Index">Ver eventos</a>
+        </div>
+      </div>
+      <div class="col-lg-5 text-center">
+        <div class="logo-card shadow-lg">
+          <img src="/img/school-logo.png" alt="Logo de la escuela" class="img-fluid rounded-circle">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MISION / VISION / VALORES -->
+<section class="py-5 bg-body-tertiary">
+  <div class="container">
+    <div class="text-center mb-4">
+      <h2 class="fw-bold">Nuestra identidad</h2>
+      <p class="text-muted">Propósitos claros para un futuro brillante.</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm border-0 rounded-4">
+          <div class="card-body p-4">
+            <div class="icon-pill mb-3">🎯</div>
+            <h5 class="card-title fw-bold">Misión</h5>
+            <p class="card-text text-secondary">
+              Brindar educación integral y de calidad, fomentando el respeto, la responsabilidad y la creatividad
+              en cada estudiante.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm border-0 rounded-4">
+          <div class="card-body p-4">
+            <div class="icon-pill mb-3">🌟</div>
+            <h5 class="card-title fw-bold">Visión</h5>
+            <p class="card-text text-secondary">
+              Ser una institución referente por su excelencia académica y su compromiso con la comunidad y el planeta.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm border-0 rounded-4">
+          <div class="card-body p-4">
+            <div class="icon-pill mb-3">🤝</div>
+            <h5 class="card-title fw-bold">Valores</h5>
+            <ul class="mb-0 text-secondary ps-3">
+              <li>Respeto y empatía</li>
+              <li>Honestidad y responsabilidad</li>
+              <li>Trabajo en equipo</li>
+              <li>Innovación y creatividad</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROXIMOS EVENTOS (placeholder listo para conectar) -->
+<section class="py-5">
+  <div class="container">
+    <div class="d-flex align-items-center justify-content-between mb-3">
+      <div>
+        <h2 class="fw-bold mb-0">Próximos eventos</h2>
+        <p class="text-muted mb-0">Bingos, ventas, partidos y más.</p>
+      </div>
+      <a class="btn btn-outline-primary" asp-controller="Eventos" asp-action="Index">Ver todos</a>
+    </div>
+
+    <div class="row g-4">
+      @* Reemplazar con un foreach cuando tengas la lista desde el controlador *@
+      <div class="col-md-4">
+        <div class="event-card card border-0 shadow-sm rounded-4 h-100">
+          <div class="card-body p-4">
+            <div class="d-flex align-items-center mb-2">
+              <div class="date-badge me-3">
+                <span class="day">12</span><span class="mon">NOV</span>
+              </div>
+              <div>
+                <h5 class="mb-1">Bingo familiar</h5>
+                <small class="text-muted">Gimnasio • 3:00 p.m.</small>
+              </div>
+            </div>
+            <p class="text-secondary mb-3">Actividad para recaudar fondos. ¡Trae a tu familia!</p>
+            <a href="#" class="btn btn-sm btn-primary">Detalles</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="event-card card border-0 shadow-sm rounded-4 h-100">
+          <div class="card-body p-4">
+            <div class="d-flex align-items-center mb-2">
+              <div class="date-badge me-3">
+                <span class="day">18</span><span class="mon">NOV</span>
+              </div>
+              <div>
+                <h5 class="mb-1">Partido amistoso</h5>
+                <small class="text-muted">Cancha • 10:00 a.m.</small>
+              </div>
+            </div>
+            <p class="text-secondary mb-3">Selección estudiantil vs. Docentes. ¡No te lo pierdas!</p>
+            <a href="#" class="btn btn-sm btn-primary">Detalles</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="event-card card border-0 shadow-sm rounded-4 h-100">
+          <div class="card-body p-4">
+            <div class="d-flex align-items-center mb-2">
+              <div class="date-badge me-3">
+                <span class="day">25</span><span class="mon">NOV</span>
+              </div>
+              <div>
+                <h5 class="mb-1">Feria de ciencias</h5>
+                <small class="text-muted">Salón multiuso • 8:00 a.m.</small>
+              </div>
+            </div>
+            <p class="text-secondary mb-3">Proyectos y experimentos de todos los grados.</p>
+            <a href="#" class="btn btn-sm btn-primary">Detalles</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BUSCADOR RAPIDO DE HORARIOS -->
+<section class="py-5 bg-body-tertiary">
+  <div class="container">
+    <div class="text-center mb-4">
+      <h2 class="fw-bold">Consulta tu horario</h2>
+      <p class="text-muted">Busca por sección o explora todas las secciones.</p>
+    </div>
+    <form class="row g-3 justify-content-center" method="get" asp-controller="Secciones" asp-action="Buscar">
+      <div class="col-md-6">
+        <input name="numeroSeccion" class="form-control form-control-lg rounded-4" placeholder="Ej. 5-2, 6-1, A-3..." />
+      </div>
+      <div class="col-md-3 d-grid d-md-block">
+        <button class="btn btn-primary btn-lg rounded-4 w-100">Buscar</button>
+      </div>
+      <div class="col-12 text-center">
+        <a asp-controller="Secciones" asp-action="Index" class="link-secondary">Ver todas las secciones</a>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- PIE -->
+<footer class="school-footer text-center text-md-start">
+  <div class="container py-4">
+    <div class="row g-4">
+      <div class="col-md-6">
+        <h5 class="fw-bold mb-2">Escuela la Luisa</h5>
+        <p class="mb-0 text-secondary">“Aprender, servir y crecer cada día”.</p>
+      </div>
+      <div class="col-md-6 text-md-end">
+        <div class="small text-secondary">
+          <div><strong>Dirección:</strong> 900 m norte del rio tempisque</div>
+          <div><strong>Teléfono:</strong> (000) 0000-0000</div>
+          <div><strong>Correo:</strong> info@escuela.cr</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>

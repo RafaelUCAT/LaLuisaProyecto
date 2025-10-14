@@ -1,0 +1,74 @@
+@using SchoolSite.Data
+@model IEnumerable<ApplicationUser>
+@{ var rolesMap = ViewBag.UserRoles as IDictionary<string,string>;
+   var allRoles = ViewBag.AllRoles as IEnumerable<string>; }
+
+<h2>Usuarios</h2>
+
+<form method="post" asp-action="Invite">
+  <input name="fullName" placeholder="Nombre completo (opcional)" />
+  <input type="email" name="email" placeholder="correo@escuela.cr" required />
+  <select name="roleName" required>
+    <option value="">-- Rol --</option>
+    @foreach (var r in allRoles){ <option value="@r">@r</option> }
+  </select>
+  <button type="submit">Invitar (envía contraseña por correo)</button>
+</form>
+
+<table>
+  <thead>
+    <tr>
+      <th><input type="checkbox" id="chkAll" /></th>
+      <th>Nombre</th><th>Email</th><th>Activo</th><th>Rol</th><th>Acciones</th>
+    </tr>
+  </thead>
+  <tbody>
+  @foreach (var u in Model)
+  {
+    var currentRole = rolesMap!=null && rolesMap.ContainsKey(u.Id) ? rolesMap[u.Id] : "";
+    <tr>
+      <td><input class="chk" type="checkbox" value="@u.Id" /></td>
+      <td>@u.FullName</td>
+      <td>@u.Email</td>
+      <td>
+        <form method="post" asp-action="ToggleActive" style="display:inline">
+          <input type="hidden" name="userId" value="@u.Id" />
+          <button type="submit">@((u.IsActive) ? "Inactivar" : "Activar")</button>
+        </form>
+      </td>
+      <td>
+        <form method="post" asp-action="ChangeRole" style="display:inline">
+          <input type="hidden" name="userId" value="@u.Id" />
+          <select name="roleName">
+            @foreach (var r in allRoles){
+              <option value="@r" selected="@(currentRole==r ? "selected" : null)">@r</option>
+            }
+          </select>
+          <button type="submit">Cambiar</button>
+        </form>
+      </td>
+      <td><!-- extras --></td>
+    </tr>
+  }
+  </tbody>
+</table>
+
+<form id="bulkDeleteForm" method="post" asp-action="BulkDelete" onsubmit="return confirm('¿Eliminar seleccionados?')">
+  <div id="bulkHidden"></div>
+  <button type="submit">Eliminar seleccionados</button>
+</form>
+
+@section Scripts{
+<script>
+document.getElementById('chkAll')?.addEventListener('change', function(){
+  document.querySelectorAll('.chk').forEach(c=>c.checked=this.checked);
+});
+document.getElementById('bulkDeleteForm')?.addEventListener('submit', function(e){
+  const cont = document.getElementById('bulkHidden'); cont.innerHTML='';
+  document.querySelectorAll('.chk:checked').forEach(c=>{
+    const i=document.createElement('input'); i.type='hidden'; i.name='userIds'; i.value=c.value; cont.appendChild(i);
+  });
+  if(!cont.children.length){ e.preventDefault(); alert('No hay usuarios seleccionados.'); }
+});
+</script>
+}

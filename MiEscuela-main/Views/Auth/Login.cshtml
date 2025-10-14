@@ -1,0 +1,10 @@
+@{ ViewData["Title"]="Iniciar sesión"; }
+<h2>Iniciar sesión</h2>
+<form method="post" asp-action="Login" asp-controller="Auth">
+  <div><label>Correo</label><input type="email" name="email" required /></div>
+  <div><label>Contraseña</label><input type="password" name="password" required /></div>
+  <button type="submit">Ingresar</button>
+</form>
+@if(!ViewData.ModelState.IsValid){
+  <p style="color:red">@ViewData.ModelState.Values.SelectMany(v=>v.Errors).FirstOrDefault()?.ErrorMessage</p>
+}

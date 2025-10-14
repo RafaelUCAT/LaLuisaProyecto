@@ -1,0 +1,158 @@
+/* =========================
+   Tema y colores
+========================= */
+:root{
+  --bg: #ffffff;
+  --text: #1b1f24;
+  --muted: #6c757d;
+
+  --primary: #0d6efd;
+  --primary-600:#0b5ed7;
+  --accent: #ffc107;
+  --success: #16a34a;
+  --danger: #dc3545;
+
+  --glass: rgba(255,255,255,0.55);
+  --glass-border: rgba(255,255,255,0.6);
+  --shadow: 0 10px 25px rgba(2, 15, 29, 0.08);
+
+  --card-bg:#ffffff;
+  --footer-bg:#f8f9fa;
+}
+
+html[data-theme="dark"]{
+  --bg: #0f1216;
+  --text: #edf1f7;
+  --muted: #b8c2cc;
+
+  --primary: #5aa2ff;
+  --primary-600:#4b86d6;
+  --accent: #ffd54a;
+
+  --glass: rgba(17,25,40,0.55);
+  --glass-border: rgba(255,255,255,0.12);
+  --shadow: 0 12px 28px rgba(0,0,0,0.35);
+
+  --card-bg:#111827;
+  --footer-bg:#0c0f13;
+}
+
+html, body { height: 100%; }
+.app-body{
+  min-height: 100%;
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* Fondo ornamental sutil */
+.bg-ornament::before,
+.bg-ornament::after{
+  content:"";
+  position: fixed;
+  inset: -10% -30% auto auto;
+  width: 50vw; height: 50vw;
+  background: radial-gradient(45% 45% at 50% 50%, rgba(13,110,253,0.16), transparent 60%),
+              radial-gradient(35% 35% at 30% 30%, rgba(255,193,7,0.18), transparent 60%);
+  z-index: -1; filter: blur(24px);
+}
+.bg-ornament::after{
+  inset: auto auto -20% -25%;
+  background: radial-gradient(40% 40% at 60% 60%, rgba(25,135,84,0.16), transparent 60%),
+              radial-gradient(30% 30% at 70% 20%, rgba(13,110,253,0.12), transparent 60%);
+}
+
+/* =========================
+   Navbar glassmorphism
+========================= */
+.navbar-glass{
+  background: var(--glass);
+  backdrop-filter: saturate(180%) blur(12px);
+  border-bottom: 1px solid var(--glass-border);
+}
+.nav-pill .nav-link{
+  border-radius: 999px;
+  padding: .5rem 1rem;
+  transition: background .2s ease;
+}
+.nav-pill .nav-link:hover{ background: rgba(13,110,253,.08); }
+.brand-mark{
+  display:inline-grid; place-items:center;
+  width: 36px; height: 36px; border-radius: 9px;
+  background: linear-gradient(135deg, var(--primary), var(--accent));
+  color: #fff; font-weight: 800; letter-spacing: .5px;
+}
+.brand-text .text-accent{ color: var(--accent); }
+.btn-icon{
+  border-radius: 999px; border:1px solid var(--glass-border);
+  background: var(--glass);
+  height: 40px; width: 40px;
+  display:flex; align-items:center; justify-content:center;
+}
+.btn-danger-soft{ background: rgba(220,53,69,.12); color: var(--danger); border: 1px solid rgba(220,53,69,.25); }
+.btn-danger-soft:hover{ background: rgba(220,53,69,.18); }
+
+/* =========================
+   Tipografía & Cards
+========================= */
+h1,h2,h3,h4,h5{ color: var(--text); }
+.text-muted, .text-secondary{ color: var(--muted)!important; }
+
+.card{
+  background: var(--card-bg);
+  border: 1px solid rgba(0,0,0,.05);
+  box-shadow: var(--shadow);
+}
+
+/* =========================
+   Hero (útil para Home)
+========================= */
+.hero-school{
+  min-height: 60vh;
+  background:
+    radial-gradient(60% 60% at 10% 10%, rgba(255,255,255,0.09), transparent 60%),
+    radial-gradient(40% 40% at 90% 10%, rgba(255,255,255,0.07), transparent 60%),
+    linear-gradient(135deg, var(--primary) 0%, var(--primary-600) 55%, #1b84f8 100%);
+  color: #fff;
+}
+.hero-school .btn{ box-shadow: 0 8px 20px rgba(0,0,0,.12); }
+
+/* =========================
+   Eventos (Home)
+========================= */
+.event-card .date-badge{
+  display:flex; flex-direction:column; align-items:center; justify-content:center;
+  width:56px; height:56px; border-radius:12px;
+  background: rgba(13,110,253,.1); color:#fff;
+  background-image: linear-gradient(180deg, var(--primary), var(--primary-600));
+  box-shadow: 0 8px 18px rgba(13,110,253,.25);
+}
+.event-card .date-badge .day{ font-size: 20px; font-weight: 800; line-height: 1; }
+.event-card .date-badge .mon{ font-size: 11px; letter-spacing: 1.2px; opacity: .9; }
+
+/* =========================
+   Footer
+========================= */
+.school-footer{
+  background: var(--footer-bg);
+  border-top: 1px solid rgba(0,0,0,.06);
+}
+.brand-mark-sm{
+  display:inline-grid; place-items:center;
+  width: 28px; height: 28px; border-radius: 8px;
+  background: linear-gradient(135deg, var(--primary), var(--accent));
+  color: #fff; font-weight: 800; font-size: 13px;
+}
+
+/* =========================
+   Transiciones sutiles
+========================= */
+a, button, .btn { transition: all .2s ease; }
+.navbar-brand:hover .brand-mark{ transform: translateY(-1px) scale(1.02); }
+
+/* =========================
+   Utilidades
+========================= */
+.rounded-4{ border-radius: 1rem!important; }
+.link-muted{ color: var(--muted); text-decoration: none; }
+.link-muted:hover{ color: var(--text); text-decoration: underline; }
+.page-container{ min-height: calc(100vh - 220px); }

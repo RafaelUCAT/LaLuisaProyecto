@@ -1,0 +1,22 @@
+@model IEnumerable<Microsoft.AspNetCore.Identity.IdentityRole>
+<h2>Roles</h2>
+<form method="post" asp-action="Create">
+  <input name="name" placeholder="Nuevo rol" required />
+  <button type="submit">Crear</button>
+</form>
+<table>
+  <thead><tr><th>Nombre</th><th>Acciones</th></tr></thead>
+  <tbody>
+  @foreach(var r in Model){
+    <tr>
+      <td>@r.Name</td>
+      <td>
+        <form method="post" asp-action="Delete">
+          <input type="hidden" name="id" value="@r.Id" />
+          <button type="submit" onclick="return confirm('¿Eliminar rol?')">Eliminar</button>
+        </form>
+      </td>
+    </tr>
+  }
+  </tbody>
+</table>
