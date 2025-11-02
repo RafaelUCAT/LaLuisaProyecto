@@ -1,0 +1,668 @@
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\appsettings.json
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\ProyectoLuisa.staticwebassets.runtime.json
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\ProyectoLuisa.staticwebassets.endpoints.json
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\ProyectoLuisa.exe
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\ProyectoLuisa.deps.json
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\ProyectoLuisa.runtimeconfig.json
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\ProyectoLuisa.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\ProyectoLuisa.pdb
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\Humanizer.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\Microsoft.Data.Sqlite.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Sqlite.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\Mono.TextTemplating.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\SQLitePCLRaw.batteries_v2.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\SQLitePCLRaw.core.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\SQLitePCLRaw.provider.e_sqlite3.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\System.CodeDom.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\System.Composition.Convention.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\System.Composition.Hosting.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\System.Composition.Runtime.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\System.Composition.TypedParts.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\System.Text.Json.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\runtimes\browser-wasm\nativeassets\net9.0\e_sqlite3.a
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\runtimes\linux-arm\native\libe_sqlite3.so
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\runtimes\linux-arm64\native\libe_sqlite3.so
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\runtimes\linux-armel\native\libe_sqlite3.so
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\runtimes\linux-mips64\native\libe_sqlite3.so
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\runtimes\linux-musl-arm\native\libe_sqlite3.so
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\runtimes\linux-musl-arm64\native\libe_sqlite3.so
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\runtimes\linux-musl-s390x\native\libe_sqlite3.so
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\runtimes\linux-musl-x64\native\libe_sqlite3.so
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\runtimes\linux-ppc64le\native\libe_sqlite3.so
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\runtimes\linux-s390x\native\libe_sqlite3.so
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\runtimes\linux-x64\native\libe_sqlite3.so
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\runtimes\linux-x86\native\libe_sqlite3.so
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\runtimes\maccatalyst-arm64\native\libe_sqlite3.dylib
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\runtimes\maccatalyst-x64\native\libe_sqlite3.dylib
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\runtimes\osx-arm64\native\libe_sqlite3.dylib
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\runtimes\osx-x64\native\libe_sqlite3.dylib
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\runtimes\win-arm\native\e_sqlite3.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\runtimes\win-arm64\native\e_sqlite3.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\runtimes\win-x64\native\e_sqlite3.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\runtimes\win-x86\native\e_sqlite3.dll
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\ProyectoLuisa.csproj.AssemblyReference.cache
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\ProyectoLuisa.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\ProyectoLuisa.AssemblyInfoInputs.cache
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\ProyectoLuisa.AssemblyInfo.cs
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\ProyectoLuisa.csproj.CoreCompileInputs.cache
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\ProyectoLuisa.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\ProyectoLuisa.RazorAssemblyInfo.cache
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\ProyectoLuisa.RazorAssemblyInfo.cs
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\scopedcss\bundle\ProyectoLuisa.styles.css
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\scopedcss\projectbundle\ProyectoLuisa.bundle.scp.css
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\compressed\3t1j078yfw-b9sayid5wm.gz
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\compressed\7c5bjzg5gj-61n19gt1b8.gz
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\compressed\htbv22xzpw-xtxxf3hu2r.gz
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\compressed\vsisf4c1gn-bqjiyaj88i.gz
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\compressed\f97o3ue9rk-c2jlpeoesf.gz
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\compressed\3s2j3j2beo-erw9l3u2r3.gz
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\compressed\78sq611y4j-aexeepp0ev.gz
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\compressed\eaz2eyox30-d7shbmvgxk.gz
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\compressed\q77s7htb2c-ausgxo2sd3.gz
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\compressed\vi1mhav4rb-k8d9w2qqmf.gz
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\compressed\m0gpbzqz1h-cosvhxvwiu.gz
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\compressed\fymugf233y-ub07r2b239.gz
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\compressed\3dmpzoxo4o-fvhpjtyr6v.gz
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\compressed\bb4bzug9xr-b7pk76d08c.gz
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\compressed\wakfc0ulc5-fsbi9cje9m.gz
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\compressed\8jvsv987ci-rzd6atqjts.gz
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\compressed\prsygoleuk-ee0r1s7dh0.gz
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\compressed\brgtdu1t9a-dxx9fxp4il.gz
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\compressed\wxwrb7jula-jd9uben2k1.gz
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\compressed\sponzofo1m-khv3u5hwcm.gz
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\compressed\yj5jsy23gt-r4e9w2rdcm.gz
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\compressed\spwlsgd0ji-lcd1t2u6c8.gz
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\compressed\unhtkoxhb0-c2oey78nd0.gz
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\compressed\an5z95pvwg-tdbxkamptv.gz
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\compressed\czirfqmc62-j5mq2jizvt.gz
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\compressed\3jke8h5hgy-06098lyss8.gz
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\compressed\bi91ufvrrj-nvvlpmu67g.gz
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\compressed\mktprws5ox-s35ty4nyc5.gz
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\compressed\em7s591tuu-pj5nd1wqec.gz
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\compressed\s5fe06vlge-46ein0sx1k.gz
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\compressed\3epo50irgl-v0zj4ognzu.gz
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\compressed\o4vu1wtakp-37tfw0ft22.gz
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\compressed\2axqljdjvj-hrwsygsryq.gz
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\compressed\6zjgwerpan-pk9g2wxc8p.gz
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\compressed\thvajas73h-ft3s53vfgj.gz
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\compressed\qprdilzq0r-6cfz1n2cew.gz
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\compressed\3gbaf55e1f-6pdc2jztkx.gz
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\compressed\swyce14zlk-493y06b0oq.gz
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\compressed\57dndlq4ml-iovd86k7lj.gz
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\compressed\i1ehy10aa3-vr1egmr9el.gz
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\compressed\rqm8xr6cb1-kbrnm935zg.gz
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\compressed\sed70dfrb8-jj8uyg4cgr.gz
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\compressed\a6v5k1erxt-y7v9cxd14o.gz
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\compressed\1u2uolo56y-notf2xhcfb.gz
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\compressed\mirh957dx9-h1s4sie4z3.gz
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\compressed\61rogk52ti-63fj8s7r0e.gz
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\compressed\r6ic4dj3yo-0j3bgjxly4.gz
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\compressed\74wv0co5uz-47otxtyo56.gz
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\compressed\1d6ysxyqyr-4v8eqarkd7.gz
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\compressed\tupz44wy5s-356vix0kms.gz
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\compressed\pr335oawnv-83jwlth58m.gz
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\compressed\i9j695n68e-mrlpezrjn3.gz
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\compressed\k1bdt0ctlx-lzl9nlhx6b.gz
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\compressed\3i3jl34qya-ag7o75518u.gz
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\compressed\e44sxy3gd1-x0q3zqp4vz.gz
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\compressed\3q014prqqa-0i3buxo5is.gz
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\compressed\2hbsgy0gly-o1o13a6vjx.gz
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\compressed\je61l5xkj0-ttgo8qnofa.gz
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\compressed\k4xegkjmny-2z0ns9nrw6.gz
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\compressed\yflhjxayhz-muycvpuwrr.gz
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\compressed\n78z13vg4f-87fc7y1x7t.gz
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\compressed\2fwwt5ozsx-mlv21k5csn.gz
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\compressed\m7q8z2r7co-v9yy0890e9.gz
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\compressed\5tzexkdh6t-v9yy0890e9.gz
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\Proyecto.38F96B81.Up2Date
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\ProyectoLuisa.dll
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\refint\ProyectoLuisa.dll
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\ProyectoLuisa.pdb
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\ProyectoLuisa.genruntimeconfig.cache
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\ref\ProyectoLuisa.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\MySqlConnector.dll
+C:\Users\danie\ProyectoLuisa\bin\Debug\net9.0\Pomelo.EntityFrameworkCore.MySql.dll
+C:\Users\danie\ProyectoLuisa\obj\Debug\net9.0\ProyectoLuisa.sourcelink.json
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\appsettings.json
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\ProyectoLuisa.staticwebassets.runtime.json
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\ProyectoLuisa.staticwebassets.endpoints.json
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\ProyectoLuisa.exe
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\ProyectoLuisa.deps.json
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\ProyectoLuisa.runtimeconfig.json
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\ProyectoLuisa.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\ProyectoLuisa.pdb
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\Humanizer.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\Microsoft.Data.Sqlite.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Sqlite.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\Mono.TextTemplating.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\MySqlConnector.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\Pomelo.EntityFrameworkCore.MySql.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\SQLitePCLRaw.batteries_v2.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\SQLitePCLRaw.core.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\SQLitePCLRaw.provider.e_sqlite3.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\System.CodeDom.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\System.Composition.Convention.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\System.Composition.Hosting.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\System.Composition.Runtime.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\System.Composition.TypedParts.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\System.Text.Json.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\runtimes\browser-wasm\nativeassets\net9.0\e_sqlite3.a
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\runtimes\linux-arm\native\libe_sqlite3.so
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\runtimes\linux-arm64\native\libe_sqlite3.so
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\runtimes\linux-armel\native\libe_sqlite3.so
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\runtimes\linux-mips64\native\libe_sqlite3.so
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\runtimes\linux-musl-arm\native\libe_sqlite3.so
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\runtimes\linux-musl-arm64\native\libe_sqlite3.so
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\runtimes\linux-musl-s390x\native\libe_sqlite3.so
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\runtimes\linux-musl-x64\native\libe_sqlite3.so
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\runtimes\linux-ppc64le\native\libe_sqlite3.so
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\runtimes\linux-s390x\native\libe_sqlite3.so
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\runtimes\linux-x64\native\libe_sqlite3.so
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\runtimes\linux-x86\native\libe_sqlite3.so
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\runtimes\maccatalyst-arm64\native\libe_sqlite3.dylib
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\runtimes\maccatalyst-x64\native\libe_sqlite3.dylib
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\runtimes\osx-arm64\native\libe_sqlite3.dylib
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\runtimes\osx-x64\native\libe_sqlite3.dylib
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\runtimes\win-arm\native\e_sqlite3.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\runtimes\win-arm64\native\e_sqlite3.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\runtimes\win-x64\native\e_sqlite3.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\bin\Debug\net9.0\runtimes\win-x86\native\e_sqlite3.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\ProyectoLuisa.csproj.AssemblyReference.cache
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\ProyectoLuisa.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\ProyectoLuisa.AssemblyInfoInputs.cache
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\ProyectoLuisa.AssemblyInfo.cs
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\ProyectoLuisa.csproj.CoreCompileInputs.cache
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\ProyectoLuisa.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\ProyectoLuisa.RazorAssemblyInfo.cache
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\ProyectoLuisa.RazorAssemblyInfo.cs
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\ProyectoLuisa.sourcelink.json
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\scopedcss\bundle\ProyectoLuisa.styles.css
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\scopedcss\projectbundle\ProyectoLuisa.bundle.scp.css
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\compressed\3t1j078yfw-b9sayid5wm.gz
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\compressed\7c5bjzg5gj-61n19gt1b8.gz
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\compressed\htbv22xzpw-xtxxf3hu2r.gz
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\compressed\vsisf4c1gn-t1cqhe9u97.gz
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\compressed\f97o3ue9rk-c2jlpeoesf.gz
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\compressed\3s2j3j2beo-sejl45xvog.gz
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\compressed\78sq611y4j-aexeepp0ev.gz
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\compressed\eaz2eyox30-xvp3kq03qx.gz
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\compressed\q77s7htb2c-ausgxo2sd3.gz
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\compressed\vi1mhav4rb-22vffe00uq.gz
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\compressed\m0gpbzqz1h-cosvhxvwiu.gz
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\compressed\fymugf233y-qesaa3a1fm.gz
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\compressed\3dmpzoxo4o-fvhpjtyr6v.gz
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\compressed\bb4bzug9xr-tmc1g35s3z.gz
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\compressed\wakfc0ulc5-fsbi9cje9m.gz
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\compressed\8jvsv987ci-rxsg74s51o.gz
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\compressed\prsygoleuk-ee0r1s7dh0.gz
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\compressed\brgtdu1t9a-q9ht133ko3.gz
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\compressed\wxwrb7jula-jd9uben2k1.gz
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\compressed\sponzofo1m-gye83jo8yx.gz
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\compressed\yj5jsy23gt-r4e9w2rdcm.gz
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\compressed\spwlsgd0ji-wl58j5mj3v.gz
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\compressed\unhtkoxhb0-c2oey78nd0.gz
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\compressed\an5z95pvwg-d4r6k3f320.gz
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\compressed\czirfqmc62-j5mq2jizvt.gz
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\compressed\3jke8h5hgy-keugtjm085.gz
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\compressed\bi91ufvrrj-nvvlpmu67g.gz
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\compressed\mktprws5ox-zub09dkrxp.gz
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\compressed\em7s591tuu-pj5nd1wqec.gz
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\compressed\s5fe06vlge-43atpzeawx.gz
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\compressed\3epo50irgl-v0zj4ognzu.gz
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\compressed\o4vu1wtakp-ynyaa8k90p.gz
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\compressed\2axqljdjvj-hrwsygsryq.gz
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\compressed\6zjgwerpan-c63t5i9ira.gz
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\compressed\thvajas73h-ft3s53vfgj.gz
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\compressed\qprdilzq0r-4094rpi4f9.gz
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\compressed\3gbaf55e1f-6pdc2jztkx.gz
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\compressed\swyce14zlk-hd3gran6i8.gz
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\compressed\57dndlq4ml-iovd86k7lj.gz
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\compressed\i1ehy10aa3-ltid2c489k.gz
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\compressed\rqm8xr6cb1-kbrnm935zg.gz
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\compressed\sed70dfrb8-8vyfqsqgz1.gz
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\compressed\a6v5k1erxt-y7v9cxd14o.gz
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\compressed\1u2uolo56y-u9q1upor1n.gz
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\compressed\mirh957dx9-h1s4sie4z3.gz
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\compressed\61rogk52ti-4d85u1mtcx.gz
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\compressed\r6ic4dj3yo-0j3bgjxly4.gz
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\compressed\74wv0co5uz-03hjc8e09r.gz
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\compressed\1d6ysxyqyr-48y08845bh.gz
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\compressed\tupz44wy5s-356vix0kms.gz
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\compressed\pr335oawnv-83jwlth58m.gz
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\compressed\i9j695n68e-mrlpezrjn3.gz
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\compressed\k1bdt0ctlx-worgj0nhwm.gz
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\compressed\3i3jl34qya-gk0pw8i4co.gz
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\compressed\e44sxy3gd1-x0q3zqp4vz.gz
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\compressed\3q014prqqa-d6nrnj6jjx.gz
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\compressed\2hbsgy0gly-m9qm4tazc0.gz
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\compressed\je61l5xkj0-ttgo8qnofa.gz
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\compressed\k4xegkjmny-jjsuc0puko.gz
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\compressed\yflhjxayhz-9vr69e8ynj.gz
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\compressed\n78z13vg4f-87fc7y1x7t.gz
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\compressed\2fwwt5ozsx-mlv21k5csn.gz
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\compressed\m7q8z2r7co-v9yy0890e9.gz
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\compressed\5tzexkdh6t-v9yy0890e9.gz
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\Proyecto.38F96B81.Up2Date
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\ProyectoLuisa.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\refint\ProyectoLuisa.dll
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\ProyectoLuisa.pdb
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\ProyectoLuisa.genruntimeconfig.cache
+C:\Users\danie\OneDrive\Escritorio\Actividades Jicaral\LuisaProyecto\obj\Debug\net9.0\ref\ProyectoLuisa.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\appsettings.Development.json
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\appsettings.json
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\ProyectoLuisa.staticwebassets.runtime.json
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\ProyectoLuisa.staticwebassets.endpoints.json
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\ProyectoLuisa.exe
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\ProyectoLuisa.deps.json
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\ProyectoLuisa.runtimeconfig.json
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\ProyectoLuisa.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\ProyectoLuisa.pdb
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\Humanizer.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\Microsoft.Data.Sqlite.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Sqlite.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\Mono.TextTemplating.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\MySqlConnector.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\Pomelo.EntityFrameworkCore.MySql.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\SQLitePCLRaw.batteries_v2.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\SQLitePCLRaw.core.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\SQLitePCLRaw.provider.e_sqlite3.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\System.CodeDom.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\System.Composition.Convention.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\System.Composition.Hosting.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\System.Composition.Runtime.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\System.Composition.TypedParts.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\System.Text.Json.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\runtimes\browser-wasm\nativeassets\net9.0\e_sqlite3.a
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\runtimes\linux-arm\native\libe_sqlite3.so
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\runtimes\linux-arm64\native\libe_sqlite3.so
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\runtimes\linux-armel\native\libe_sqlite3.so
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\runtimes\linux-mips64\native\libe_sqlite3.so
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\runtimes\linux-musl-arm\native\libe_sqlite3.so
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\runtimes\linux-musl-arm64\native\libe_sqlite3.so
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\runtimes\linux-musl-s390x\native\libe_sqlite3.so
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\runtimes\linux-musl-x64\native\libe_sqlite3.so
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\runtimes\linux-ppc64le\native\libe_sqlite3.so
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\runtimes\linux-s390x\native\libe_sqlite3.so
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\runtimes\linux-x64\native\libe_sqlite3.so
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\runtimes\linux-x86\native\libe_sqlite3.so
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\runtimes\maccatalyst-arm64\native\libe_sqlite3.dylib
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\runtimes\maccatalyst-x64\native\libe_sqlite3.dylib
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\runtimes\osx-arm64\native\libe_sqlite3.dylib
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\runtimes\osx-x64\native\libe_sqlite3.dylib
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\runtimes\win-arm\native\e_sqlite3.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\runtimes\win-arm64\native\e_sqlite3.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\runtimes\win-x64\native\e_sqlite3.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\bin\Debug\net9.0\runtimes\win-x86\native\e_sqlite3.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\ProyectoLuisa.csproj.AssemblyReference.cache
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\rpswa.dswa.cache.json
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\ProyectoLuisa.GeneratedMSBuildEditorConfig.editorconfig
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\ProyectoLuisa.AssemblyInfoInputs.cache
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\ProyectoLuisa.AssemblyInfo.cs
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\ProyectoLuisa.csproj.CoreCompileInputs.cache
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\ProyectoLuisa.MvcApplicationPartsAssemblyInfo.cache
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\ProyectoLuisa.RazorAssemblyInfo.cache
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\ProyectoLuisa.RazorAssemblyInfo.cs
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\rjimswa.dswa.cache.json
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\scopedcss\bundle\ProyectoLuisa.styles.css
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\scopedcss\projectbundle\ProyectoLuisa.bundle.scp.css
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\compressed\3t1j078yfw-lugek5hnai.gz
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\compressed\7c5bjzg5gj-61n19gt1b8.gz
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\compressed\htbv22xzpw-fr7q2aak1r.gz
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\compressed\vsisf4c1gn-bqjiyaj88i.gz
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\compressed\f97o3ue9rk-c2jlpeoesf.gz
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\compressed\3s2j3j2beo-erw9l3u2r3.gz
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\compressed\78sq611y4j-aexeepp0ev.gz
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\compressed\eaz2eyox30-d7shbmvgxk.gz
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\compressed\q77s7htb2c-ausgxo2sd3.gz
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\compressed\vi1mhav4rb-k8d9w2qqmf.gz
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\compressed\m0gpbzqz1h-cosvhxvwiu.gz
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\compressed\fymugf233y-ub07r2b239.gz
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\compressed\3dmpzoxo4o-fvhpjtyr6v.gz
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\compressed\bb4bzug9xr-b7pk76d08c.gz
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\compressed\wakfc0ulc5-fsbi9cje9m.gz
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\compressed\8jvsv987ci-rzd6atqjts.gz
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\compressed\prsygoleuk-ee0r1s7dh0.gz
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\compressed\brgtdu1t9a-dxx9fxp4il.gz
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\compressed\wxwrb7jula-jd9uben2k1.gz
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\compressed\sponzofo1m-khv3u5hwcm.gz
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\compressed\yj5jsy23gt-r4e9w2rdcm.gz
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\compressed\spwlsgd0ji-lcd1t2u6c8.gz
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\compressed\unhtkoxhb0-c2oey78nd0.gz
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\compressed\an5z95pvwg-tdbxkamptv.gz
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\compressed\czirfqmc62-j5mq2jizvt.gz
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\compressed\3jke8h5hgy-06098lyss8.gz
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\compressed\bi91ufvrrj-nvvlpmu67g.gz
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\compressed\mktprws5ox-s35ty4nyc5.gz
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\compressed\em7s591tuu-pj5nd1wqec.gz
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\compressed\s5fe06vlge-46ein0sx1k.gz
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\compressed\3epo50irgl-v0zj4ognzu.gz
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\compressed\o4vu1wtakp-37tfw0ft22.gz
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\compressed\2axqljdjvj-hrwsygsryq.gz
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\compressed\6zjgwerpan-pk9g2wxc8p.gz
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\compressed\thvajas73h-ft3s53vfgj.gz
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\compressed\qprdilzq0r-6cfz1n2cew.gz
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\compressed\3gbaf55e1f-6pdc2jztkx.gz
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\compressed\swyce14zlk-493y06b0oq.gz
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\compressed\57dndlq4ml-iovd86k7lj.gz
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\compressed\i1ehy10aa3-vr1egmr9el.gz
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\compressed\rqm8xr6cb1-kbrnm935zg.gz
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\compressed\sed70dfrb8-jj8uyg4cgr.gz
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\compressed\a6v5k1erxt-y7v9cxd14o.gz
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\compressed\1u2uolo56y-notf2xhcfb.gz
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\compressed\mirh957dx9-h1s4sie4z3.gz
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\compressed\61rogk52ti-63fj8s7r0e.gz
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\compressed\r6ic4dj3yo-0j3bgjxly4.gz
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\compressed\74wv0co5uz-47otxtyo56.gz
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\compressed\1d6ysxyqyr-4v8eqarkd7.gz
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\compressed\tupz44wy5s-l3n5xuwxn8.gz
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\compressed\pr335oawnv-ilo7uva0vt.gz
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\compressed\i9j695n68e-qlccset4i1.gz
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\compressed\k1bdt0ctlx-lzl9nlhx6b.gz
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\compressed\3i3jl34qya-ag7o75518u.gz
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\compressed\e44sxy3gd1-xzw0cte36n.gz
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\compressed\3q014prqqa-0i3buxo5is.gz
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\compressed\2hbsgy0gly-o1o13a6vjx.gz
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\compressed\je61l5xkj0-ttgo8qnofa.gz
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\compressed\k4xegkjmny-2z0ns9nrw6.gz
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\compressed\yflhjxayhz-muycvpuwrr.gz
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\compressed\n78z13vg4f-87fc7y1x7t.gz
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\compressed\2fwwt5ozsx-jfsiqqwiad.gz
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\compressed\m7q8z2r7co-v9yy0890e9.gz
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\compressed\5tzexkdh6t-v9yy0890e9.gz
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\staticwebassets.build.json
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\staticwebassets.build.json.cache
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\staticwebassets.development.json
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\Proyecto.38F96B81.Up2Date
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\ProyectoLuisa.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\refint\ProyectoLuisa.dll
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\ProyectoLuisa.pdb
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\ProyectoLuisa.genruntimeconfig.cache
+D:\Universidad\Proyectofinal\LuisaProyecto-main\obj\Debug\net9.0\ref\ProyectoLuisa.dll

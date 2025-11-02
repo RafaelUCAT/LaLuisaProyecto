@@ -1,0 +1,135 @@
+﻿@{
+    ViewData["Title"] = "Inicio";
+    var eventos  = ViewBag.Eventos as IEnumerable<ProyectoLuisa.Models.Evento>;
+    var horarios = ViewBag.Horarios as IEnumerable<ProyectoLuisa.Models.Horario>;
+    var info     = ViewBag.Info as ProyectoLuisa.Models.InformacionInstitucional;
+
+    string FormatHora(object hora)
+    {
+        // Soporta TimeSpan o DateTime
+        if (hora is TimeSpan ts) return ts.ToString(@"hh\:mm");
+        if (hora is DateTime dt) return dt.ToString("HH:mm");
+        return hora?.ToString() ?? "";
+    }
+}
+
+<!-- Banner -->
+<div class="bg-primary text-white text-center py-5 mb-5">
+    <h1 class="fw-bold">Bienvenido a la Escuela La Luisa</h1>
+    <p>Conectando docentes, estudiantes y comunidad educativa</p>
+</div>
+
+
+<div class="container">
+
+    <!-- Misión y Visión -->
+    <div class="row mb-4 g-4">
+        <div class="col-md-6">
+            <div class="card shadow-sm border-0 h-100">
+                <div class="card-body">
+                    <h3 class="text-primary mb-3">Misión</h3>
+                    <p class="mb-0">
+                        @(info?.Mision ?? "Agrega la misión en la sección de Información Institucional.")
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="card shadow-sm border-0 h-100">
+                <div class="card-body">
+                    <h3 class="text-success mb-3">Visión</h3>
+                    <p class="mb-0">
+                        @(info?.Vision ?? "Agrega la visión en la sección de Información Institucional.")
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Historia -->
+    <div class="row mb-5">
+        <div class="col-12">
+            <div class="card shadow-sm border-0">
+                <div class="card-body">
+                    <h3 class="mb-3">Historia</h3>
+                    <p class="mb-3">
+                        @(info?.Historia ?? "Agrega la historia en la sección de Información Institucional.")
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Imagen institucional -->
+    <div class="text-center mb-5">
+    <img src="/img/escuela-la-luisa.jpg" 
+         alt="Escuela La Luisa"
+         class="img-fluid rounded shadow-lg w-100"
+         style="max-height: 420px; object-fit: cover; border-radius: 12px;">
+</div>
+
+    <!-- Eventos públicos -->
+    <h2 class="mb-3 text-center text-primary">Últimos eventos</h2>
+    @if (eventos != null && eventos.Any())
+    {
+        <div class="row mb-5 g-4">
+            @foreach (var e in eventos)
+            {
+                <div class="col-md-4">
+                    <div class="card shadow-sm border-0 h-100">
+                        @if (!string.IsNullOrWhiteSpace(e.ImagenUrl))
+                        {
+                            <img src="@e.ImagenUrl" class="card-img-top" style="height:180px; object-fit:cover;" alt="@e.Titulo">
+                        }
+                        <div class="card-body">
+                            <h5 class="fw-bold">@e.Titulo</h5>
+                            <p class="mb-2">@e.Descripcion</p>
+                            <small class="text-muted d-block">Fecha: @e.Fecha.ToString("dd/MM/yyyy")</small>
+                            @* Si tienes acción Detalle:
+                            <a asp-controller="Eventos" asp-action="Detalle" asp-route-id="@e.Id" class="btn btn-sm btn-outline-primary mt-2">Ver detalle</a>
+                            *@
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    }
+    else
+    {
+        <p class="text-center text-muted mb-5">No hay eventos publicados por ahora.</p>
+    }
+
+    <!-- Horarios Escolares -->
+    <h2 class="mb-3 text-center text-success">Horarios Escolares</h2>
+    @if (horarios != null && horarios.Any())
+    {
+        <div class="table-responsive mb-5">
+            <table class="table table-striped shadow-sm align-middle">
+                <thead class="table-success">
+                    <tr>
+                        <th>Materia</th>
+                        <th>Día</th>
+                        <th>Hora inicio</th>
+                        <th>Hora fin</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var h in horarios)
+                    {
+                        <tr>
+                            <td>@h.Materia</td>
+                            <td>@h.DiaSemana</td>
+                            <td>@FormatHora(h.HoraInicio)</td>
+                            <td>@FormatHora(h.HoraFin)</td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    }
+    else
+    {
+        <p class="text-center text-muted">Aún no se han publicado horarios.</p>
+    }
+</div>

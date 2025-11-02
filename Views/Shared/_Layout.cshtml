@@ -1,0 +1,161 @@
+﻿@using Microsoft.AspNetCore.Http
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Plataforma Luisa</title>
+
+    <!-- Bootstrap & Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <style>
+        body {
+            background-color: #f9f9f9;
+            font-family: 'Segoe UI', sans-serif;
+        }
+        .navbar-brand {
+            font-weight: 600;
+            color: #0d6efd !important;
+        }
+        .navbar-nav .nav-link {
+            font-weight: 500;
+            color: #333 !important;
+        }
+        .navbar-nav .nav-link:hover {
+            color: #0d6efd !important;
+        }
+        footer {
+            background-color: #f1f1f1;
+            padding: 24px 0;
+            text-align: center;
+            color: #555;
+            margin-top: 40px;
+            border-top: 1px solid #ddd;
+        }
+        footer .school-name {
+            font-weight: 700;
+            color: #0d6efd;
+            letter-spacing: .2px;
+        }
+        footer .contact-line {
+            margin: 0;
+        }
+        footer small {
+            color: #888;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 🔹 Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light shadow-sm sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="/">Plataforma Luisa</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+
+                    <li class="nav-item"><a class="nav-link" href="/">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/Eventos">Eventos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/Horarios">Horarios</a></li>
+
+                    <!-- ✅ Botón público -->
+                    <li class="nav-item">
+                        <a class="nav-link" asp-controller="Informacion" asp-action="Public">Información institucional</a>
+                    </li>
+
+                    <!-- Solo visible para Admin o Docente -->
+                    @if (Context.Session.GetString("Rol") == "Admin" || Context.Session.GetString("Rol") == "Docente")
+                    {
+                        <li class="nav-item">
+                            <a class="nav-link text-success fw-semibold" asp-controller="Informacion" asp-action="Index">
+                                <i class="bi bi-gear"></i> Administrar información
+                            </a>
+                        </li>
+                    }
+
+                    <!-- Paneles según rol -->
+                    @if (Context.Session.GetString("Rol") == "Admin")
+                    {
+                        <li class="nav-item">
+                            <a class="nav-link text-primary fw-semibold" href="/Admin">
+                                <i class="bi bi-speedometer2"></i> Panel Admin
+                            </a>
+                        </li>
+                    }
+                    else if (Context.Session.GetString("Rol") == "Docente")
+                    {
+                        <li class="nav-item">
+                            <a class="nav-link text-primary fw-semibold" href="/Docente/Inicio">
+                                <i class="bi bi-journal-text"></i> Panel Docente
+                            </a>
+                        </li>
+                    }
+                </ul>
+
+                <!-- 🔹 Login o usuario activo -->
+                @if (Context.Session.GetString("Nombre") == null)
+                {
+                    <a href="/Login" class="btn btn-outline-primary">
+                        <i class="bi bi-box-arrow-in-right"></i> Iniciar Sesión
+                    </a>
+                }
+                else
+                {
+                    <div class="d-flex align-items-center gap-3">
+                        <span class="text-muted">
+                            👋 Hola, <strong>@Context.Session.GetString("Nombre")</strong>
+                        </span>
+                        <a href="/Login/Logout" class="btn btn-danger btn-sm">
+                            <i class="bi bi-box-arrow-right"></i> Cerrar sesión
+                        </a>
+                    </div>
+                }
+            </div>
+        </div>
+    </nav>
+
+    <!-- 🔹 Contenido -->
+    <main role="main" class="container mt-4 mb-5">
+        @RenderBody()
+    </main>
+
+    <!-- 🔹 Footer (actualizado) -->
+    <footer>
+        <div class="container">
+            <h5 class="school-name mb-1">Escuela La Luisa</h5>
+
+            @if (ViewBag.Info != null)
+            {
+                @* Líneas de contacto limpias *@
+                @if (!string.IsNullOrWhiteSpace((string)ViewBag.Info.Direccion))
+                {
+                    <p class="contact-line">@ViewBag.Info.Direccion</p>
+                }
+                @if (!string.IsNullOrWhiteSpace((string)ViewBag.Info.Telefono) || !string.IsNullOrWhiteSpace((string)ViewBag.Info.Correo))
+                {
+                    <p class="contact-line">
+                        @(string.IsNullOrWhiteSpace((string)ViewBag.Info.Telefono) ? "" : $"Tel: {ViewBag.Info.Telefono}")
+                        @((!string.IsNullOrWhiteSpace((string)ViewBag.Info.Telefono) && !string.IsNullOrWhiteSpace((string)ViewBag.Info.Correo)) ? " | " : "")
+                        @(string.IsNullOrWhiteSpace((string)ViewBag.Info.Correo) ? "" : $"Correo: {ViewBag.Info.Correo}")
+                    </p>
+                }
+            }
+            else
+            {
+                <p class="contact-line">La Luisa de Pocosol, San Carlos, Alajuela</p>
+            }
+
+            <small class="d-block mt-2">© 2025 Escuela La Luisa — Todos los derechos reservados.</small>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

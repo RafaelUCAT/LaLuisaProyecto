@@ -1,0 +1,117 @@
+@{
+    ViewData["Title"] = "Gestión de Roles";
+    var roles = ViewBag.Roles as IEnumerable<dynamic>;
+}
+
+<div class="container mt-4">
+    <h2 class="text-center mb-4 text-primary">👥 Panel de Administración - Roles</h2>
+
+    @if (TempData["Mensaje"] != null)
+    {
+        <div class="alert alert-success text-center">@TempData["Mensaje"]</div>
+    }
+    @if (TempData["Error"] != null)
+    {
+        <div class="alert alert-danger text-center">@TempData["Error"]</div>
+    }
+
+    <div class="d-flex justify-content-between mb-3">
+        <form method="post" asp-action="Crear" class="d-flex gap-2">
+            @Html.AntiForgeryToken()
+            <input type="text" name="nombreRol" class="form-control" placeholder="Nuevo rol..." required />
+            <button type="submit" class="btn btn-success">Crear Rol</button>
+        </form>
+        <a href="/Admin" class="btn btn-secondary">Volver al panel</a>
+    </div>
+
+    <table class="table table-hover align-middle shadow-sm">
+        <thead class="table-primary">
+            <tr>
+                <th>Rol</th>
+                <th>Estado</th>
+                <th style="width: 360px;">Acciones</th>
+            </tr>
+        </thead>
+        <tbody>
+        @if (roles != null)
+        {
+            foreach (var r in roles)
+            {
+                <tr>
+                    <td class="fw-semibold">@r.Nombre</td>
+
+                    <!-- ESTADO -->
+                    <td>
+                        @if (r.Nombre == "Admin")
+                        {
+                            <span class="text-muted">No modificable</span>
+                        }
+                        else
+                        {
+                            if (r.Activo)
+                            {
+                                <span class="badge bg-success">Activo</span>
+                            }
+                            else
+                            {
+                                <span class="badge bg-danger">Inactivo</span>
+                            }
+                        }
+                    </td>
+
+                    <!-- ACCIONES -->
+                    <td>
+                        @if (r.Nombre == "Admin")
+                        {
+                            <span class="text-muted">No modificable</span>
+                        }
+                        else
+                        {
+                            <div class="btn-group" role="group">
+                                <!-- Editar -->
+                                <a asp-action="Editar" asp-route-nombreRol="@r.Nombre" class="btn btn-sm btn-primary">
+                                    <i class="bi bi-pencil-square"></i> Editar
+                                </a>
+
+                                <!-- Desactivar/Reactivar -->
+                                @if (r.Activo)
+                                {
+                                    <form method="post" asp-action="Desactivar" class="d-inline">
+                                        @Html.AntiForgeryToken()
+                                        <input type="hidden" name="nombreRol" value="@r.Nombre" />
+                                        <button type="submit" class="btn btn-sm btn-outline-warning">
+                                            <i class="bi bi-pause-circle"></i> Desactivar
+                                        </button>
+                                    </form>
+                                }
+                                else
+                                {
+                                    <form method="post" asp-action="Reactivar" class="d-inline">
+                                        @Html.AntiForgeryToken()
+                                        <input type="hidden" name="nombreRol" value="@r.Nombre" />
+                                        <button type="submit" class="btn btn-sm btn-outline-success">
+                                            <i class="bi bi-play-circle"></i> Reactivar
+                                        </button>
+                                    </form>
+                                }
+
+                                <!-- Eliminar -->
+                                <form method="post" asp-action="Eliminar" class="d-inline">
+                                    @Html.AntiForgeryToken()
+                                    <input type="hidden" name="nombreRol" value="@r.Nombre" />
+                                    <button type="submit" class="btn btn-sm btn-outline-danger"
+                                            onclick="return confirm('¿Eliminar el rol @r.Nombre? Esto desactivará sus usuarios y lo quitará del sistema.');">
+                                        <i class="bi bi-trash"></i> Eliminar
+                                    </button>
+                                </form>
+                            </div>
+                        }
+                    </td>
+                </tr>
+            }
+        }
+        </tbody>
+    </table>
+</div>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">

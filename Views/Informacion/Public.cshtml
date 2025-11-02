@@ -1,0 +1,45 @@
+@model ProyectoLuisa.Models.InformacionInstitucional
+@{
+    ViewData["Title"] = "Información Institucional";
+}
+
+<div class="container py-5">
+
+    <h1 class="text-center mb-4 fw-bold">Información Institucional</h1>
+
+    <div class="row g-4 mb-4">
+        <div class="col-md-6">
+            <div class="card shadow-sm border-0 h-100">
+                <div class="card-body">
+                    <h3 class="text-primary">Misión</h3>
+                    <p>@Model?.Mision</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6">
+            <div class="card shadow-sm border-0 h-100">
+                <div class="card-body">
+                    <h3 class="text-success">Visión</h3>
+                    <p>@Model?.Vision</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="card shadow-sm border-0 mb-4">
+        <div class="card-body">
+            <h3>Historia</h3>
+            <p>@Model?.Historia</p>
+        </div>
+    </div>
+
+    <div class="card shadow-sm border-0">
+        <div class="card-body">
+            <h4 class="mb-2">Contacto</h4>
+            <p><strong>Teléfono:</strong> @Model?.Telefono</p>
+            <p><strong>Correo:</strong> @Model?.Correo</p>
+            <p><strong>Dirección:</strong> @Model?.Direccion</p>
+        </div>
+    </div>
+
+</div>

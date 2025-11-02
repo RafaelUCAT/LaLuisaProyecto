@@ -1,0 +1,43 @@
+@model ProyectoLuisa.Models.Evento
+@{
+    ViewData["Title"] = "Crear Evento";
+}
+
+<div class="container mt-4">
+    <h3 class="text-center mb-4">Crear Nuevo Evento</h3>
+
+    <form asp-action="Crear" enctype="multipart/form-data">
+        <div class="mb-3">
+            <label class="form-label">Título</label>
+            <input asp-for="Titulo" class="form-control" required />
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Descripción</label>
+            <textarea asp-for="Descripcion" class="form-control" rows="4" required></textarea>
+        </div>
+
+        <div class="mb-3">
+    <label class="form-label">Fecha</label>
+    <input asp-for="Fecha"
+           type="date"
+           class="form-control"
+           min="@DateTime.Today.ToString("yyyy-MM-dd")"
+           required />
+</div>
+
+
+        <div class="mb-3">
+            <label class="form-label">Imagen del evento</label>
+            <input type="file" name="Imagen" accept="image/*" class="form-control" />
+        </div>
+
+        <div class="mb-3 form-check">
+            <input asp-for="Publicado" type="checkbox" class="form-check-input" checked />
+            <label class="form-check-label">Publicar evento</label>
+        </div>
+
+        <button type="submit" class="btn btn-success w-100">Guardar</button>
+        <a href="/Eventos" class="btn btn-secondary w-100 mt-2">Cancelar</a>
+    </form>
+</div>
